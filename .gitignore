@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# API Keys and Secrets
+openai
+*.key
+secrets.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Temp
+tmp/
+temp/
+*.tmp
+
+# Screenshots
+*.png
+*.jpg
+*.jpeg
+
+# Sensitive files
+*.pem
+key
+*.tar.gz
+
+# Deployment docs with credentials
+EC2_DEPLOYMENT.md
+DEPLOYMENT.md
+READY_TO_DEPLOY.md
+INTEGRATION_COMPLETE.md
+QUICKSTART.md
+deploy.sh
+deploy.bat
+deploy_remote.sh
+
+# Claude
+.claude/
+
+# API Keys
+api
